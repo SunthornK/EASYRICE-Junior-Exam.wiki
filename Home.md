@@ -56,20 +56,18 @@ pnpm dev
 
 Frontend runs at `http://localhost:5173`, backend API at `http://localhost:3000`.
 
-See [[Setup & Development](https://claude.ai/chat/Setup-&-Development)](Setup-&-Development) for detailed instructions.
-
 ---
 
 ## Wiki Pages
 
 | Page | What it covers |
 |---|---|
-| [[Architecture](https://claude.ai/chat/Architecture)](Architecture) | Monorepo structure, backend layers, frontend organization |
-| [[API Reference](https://claude.ai/chat/API-Reference)](API-Reference) | All 6 REST endpoints with request/response examples |
-| [[Calculation Logic](https://claude.ai/chat/Calculation-Logic)](Calculation-Logic) | How grains are classified into composition and defects |
-| [[Data Flow](https://claude.ai/chat/Data-Flow)](Data-Flow) | End-to-end flows for create, view, edit, delete, search |
-| [[Database Schema](https://claude.ai/chat/Database-Schema)](Database-Schema) | SQLite table structure and design decisions |
-| [[Setup & Development](https://claude.ai/chat/Setup-&-Development)](Setup-&-Development) | Prerequisites, environment config, scripts, testing |
+| [[Architecture]](Architecture) | Monorepo structure, backend layers, frontend organization |
+| [[API Reference]](API-Reference) | All 6 REST endpoints with request/response examples |
+| [[Calculation Logic]](Calculation-Logic) | How grains are classified into composition and defects |
+| [[Data Flow]](Data-Flow) | End-to-end flows for create, view, edit, delete, search |
+| [[Database Schema]](Database-Schema) | SQLite table structure and design decisions |
+| [[Setup & Development]](Setup-&-Development) | Prerequisites, environment config, scripts, testing |
 
 ---
 
